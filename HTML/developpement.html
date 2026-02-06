@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Développement Web - Portfolio Killian Hélie</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/pages.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-logo">HK</div>
+    <div class="loader-bar-container">
+      <div class="loader-bar" id="loader-bar"></div>
+    </div>
+  </div>
+</div>
+
+<a href="index.html" class="btn-retour" data-loader>
+  <span class="retour-icon">←</span>
+  <span>Retour</span>
+</a>
+
+<section class="page-header">
+  <h1 class="main-title">Développement</h1>
+  <h2 class="sub-title">Web</h2>
+</section>
+
+<section class="projects-grid">
+  <!-- SITE DASHBOARD -->
+  <div class="project-card" 
+       data-title="Dashboard" 
+       data-description="Dashboard réalisé dans le cadre de mes études, c'est une visualisation météorologique du département de l'Eure"
+       data-type="website"
+       data-media="../ANNEXE/ContenuDev/Dashboard.png"
+       data-url="https://heliekil.tpweb.univ-rouen.fr/Dashboard/index.html">
+    <div class="project-img" style="background-image: url('../ANNEXE/ContenuDev/Dashboard.png');"></div>
+  </div>
+
+  <!-- SITE SFF -->
+  <div class="project-card" 
+       data-title="Sea Frite Food" 
+       data-description="Site web de food truck réalisé dans le cadre de mes études, ce dernier a été le premier gros site que j'ai créé dans la formation MMI"
+       data-type="website"
+       data-media="../ANNEXE/ContenuDev/SFF.png"
+       data-url="https://heliekil.tpweb.univ-rouen.fr/SFF/index.html">
+    <div class="project-img" style="background-image: url('../ANNEXE/ContenuDev/SFF.png');"></div>
+  </div>
+
+  <!-- PROJETS VIDES (à compléter plus tard) -->
+  <div class="project-card" 
+       data-title="Projet 3" 
+       data-description="Description du projet 3."
+       data-type="image"
+       data-media="">
+    <div class="project-img"></div>
+  </div>
+
+  <div class="project-card" 
+       data-title="Projet 4" 
+       data-description="Description du projet 4."
+       data-type="image"
+       data-media="">
+    <div class="project-img"></div>
+  </div>
+
+  <div class="project-card" 
+       data-title="Projet 5" 
+       data-description="Description du projet 5."
+       data-type="image"
+       data-media="">
+    <div class="project-img"></div>
+  </div>
+
+  <div class="project-card" 
+       data-title="Projet 6" 
+       data-description="Description du projet 6."
+       data-type="image"
+       data-media="">
+    <div class="project-img"></div>
+  </div>
+
+  <div class="project-card" 
+       data-title="Projet 7" 
+       data-description="Description du projet 7."
+       data-type="image"
+       data-media="">
+    <div class="project-img"></div>
+  </div>
+
+  <div class="project-card" 
+       data-title="Projet 8" 
+       data-description="Description du projet 8."
+       data-type="image"
+       data-media="">
+    <div class="project-img"></div>
+  </div>
+
+  <div class="project-card" 
+       data-title="Projet 9" 
+       data-description="Description du projet 9."
+       data-type="image"
+       data-media="">
+    <div class="project-img"></div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="project-modal" id="project-modal">
+  <button class="modal-close" id="modal-close">×</button>
+  <div class="modal-content">
+    <div class="modal-media" id="modal-media"></div>
+    <div class="modal-description" id="modal-description">
+      <h3 id="modal-title">Titre du projet</h3>
+      <p id="modal-text">Description du projet...</p>
+    </div>
+  </div>
+</div>
+
+<script src="../JS/pages.js"></script>
+</body>
+</html>

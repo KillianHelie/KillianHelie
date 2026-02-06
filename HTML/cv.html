@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon CV - Portfolio Killian Hélie</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/pages.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-logo">HK</div>
+    <div class="loader-bar-container">
+      <div class="loader-bar" id="loader-bar"></div>
+    </div>
+  </div>
+</div>
+
+<a href="index.html" class="btn-retour" data-loader>
+  <span class="retour-icon">←</span>
+  <span>Retour</span>
+</a>
+
+<section class="cv-container">
+  <h1 class="cv-title">Mon CV</h1>
+  
+  <div class="cv-wrapper">
+    <div class="cv-image">
+      <img src="../ANNEXE/cv_Killian_Helie.jpg" alt="CV Killian Hélie">
+    </div>
+    
+    <button id="btn-download" class="btn-telecharger">
+      <span class="download-icon">↓</span>
+      <span>Télécharger</span>
+    </button>
+  </div>
+</section>
+
+<script src="../JS/pages.js"></script>
+<script>
+  document.getElementById('btn-download').addEventListener('click', function() {
+    const lien = document.createElement('a');
+    lien.href = '../ANNEXE/cv_Killian_Helie.pdf';
+    lien.download = 'CV_Killian_Helie.pdf';
+    document.body.appendChild(lien);
+    lien.click();
+    document.body.removeChild(lien);
+  });
+</script>
+
+</body>
+</html>

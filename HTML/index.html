@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio Killian Hélie</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-logo">HK</div>
+    <div class="loader-bar-container">
+      <div class="loader-bar" id="loader-bar"></div>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <a href="cv.html" class="btn-nav" data-loader>Voir mon CV</a>
+
+  <nav class="nav">
+    <div class="burger" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="menu-deroulant" id="menu-deroulant">
+      <li><a href="#skills" data-loader>Compétences</a></li>
+      <li><a href="#video" data-loader>Projets</a></li>
+      <li><a href="#footer" data-loader>Contact</a></li>
+    </ul>
+  </nav>
+
+  <a href="#footer" class="btn-nav" data-loader>Contact</a>
+</header>
+
+<section class="hero">
+  <div class="video-3d">
+    <video autoplay muted loop playsinline>
+      <source src="../ANNEXE/Video3D.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section class="presentation">
+  <div class="presentation-left">
+    <p>Bonjour, je m’appelle Killian. Passionné et créatif depuis toujours, j’aspire à transformer cette créativité en projets concrets.</p>
+    <p>Mon parcours m’a permis de vivre de ma passion et d’exprimer pleinement ce qui est en moi.</p>
+  </div>
+  <div class="presentation-right">
+    <p><span class="highlight">L'informatique</span> c'est avant tout une <span class="highlight">passion</span>.</p>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="skill skill-1">
+    <h2>PROGRAMMATION</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>PHP</li>
+      <li>JAVASCRIPT</li>
+      <li>SQL</li>
+    </ul>
+    <div class="icon">👨‍💻</div>
+  </div>
+
+  <div class="skill skill-2">
+    <h2>AUDIOVISUEL</h2>
+    <ul>
+      <li>Premiere Pro</li>
+      <li>Illustrator</li>
+      <li>Blender</li>
+      <li>After Effect</li>
+    </ul>
+    <div class="icon">🎬</div>
+  </div>
+
+  <div class="skill skill-3">
+    <h2>AUTRES COMPETENCES</h2>
+    <ul>
+      <li>Communication</li>
+      <li>Gestion de Projet</li>
+      <li>Ergonomie</li>
+    </ul>
+    <div class="icon">💡</div>
+  </div>
+</section>
+
+<a href="developpement.html" class="media-link" data-loader>
+  <section class="media video" id="video">
+    <div class="media-track">
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_Dev1.jpg');"></div>
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_Dev2.jpg');"></div>
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_Dev3.jpg');"></div>
+    </div>
+    <span>DÉVELOPPEMENT WEB</span>
+  </section>
+</a>
+
+<a href="creation.html" class="media-link" data-loader>
+  <section class="media photo">
+    <div class="media-track">
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_Crea1.jpg');"></div>
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_Crea2.jpg');"></div>
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_Crea3.jpg');"></div>
+    </div>
+    <span>CRÉATION NUMÉRIQUE</span>
+  </section>
+</a>
+
+<a href="projet-personnel.html" class="media-link" data-loader>
+  <section class="media other">
+    <div class="media-track">
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_PP1.jpg');"></div>
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_PP2.jpg');"></div>
+      <div class="media-img" style="background-image: url('../ANNEXE/IMG_PP3.jpg');"></div>
+    </div>
+    <span>PROJET PERSONNEL</span>
+  </section>
+</a>
+
+<footer class="footer" id="footer">
+  <h2>Me contacter</h2>
+  <div class="contact-form">
+    <input type="email" class="input-contact" placeholder="adresse mail :">
+    <textarea class="textarea-contact" placeholder="commentaire :"></textarea>
+    <button class="btn-envoyer">Envoyer</button>
+  </div>
+</footer>
+
+<script src="../JS/script.js"></script>
+</body>
+</html>
